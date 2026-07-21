@@ -7,8 +7,11 @@
 ![RAG](https://img.shields.io/badge/RAG-C8A24A?style=flat-square)
 ![Live](https://img.shields.io/badge/live-pharmiq.cl-2ea44f?style=flat-square)
 
-<!-- HERO -->
-<p align="center"><i>🎬 Hero image / demo GIF coming soon — scheduling, inventory alerts and the cited-answer assistant.</i></p>
+<p align="center">
+  🚀 <a href="https://pharmiq.cl"><b>Live demo</b></a>
+</p>
+
+![Hero](assets/hero-pharmiq.jpg)
 
 ## The problem
 
@@ -50,3 +53,6 @@ Private (product IP). Happy to walk through the architecture or grant **read-onl
 Live product: [pharmiq.cl](https://pharmiq.cl).
 
 **Contact:** [Portfolio](https://cs-portfolio-psi-topaz.vercel.app) · [LinkedIn](https://www.linkedin.com/in/akhan-espinoza) · castrolorenzosegundo@gmail.com
+
+---
+<sub>Docs © 2026 Akhan Lorenzo Espinoza Rojas — All rights reserved.</sub>
